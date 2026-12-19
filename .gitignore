@@ -1,0 +1,10 @@
+*.pcap
+*.pcapng
+*.ova
+*.qcow2
+*.mp3
+*.m4a
+*.ogg
+*.key
+*.pem
+loot/
